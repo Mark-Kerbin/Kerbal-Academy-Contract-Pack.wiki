@@ -2,7 +2,8 @@ Kerbal-Academy-Contract-Pack
 Kerbal Academy Contract Pack for use with Contract Configurator by nightingale. Credit severedsolo for orginal concept and creation of Kerbal Academy up to version 1.1.8
 Credit nightingale for Contract Configurator which is a dependecy for this contract pack. (Go give him some respect) Credit Mark-Kerbin for versions 1.1.9 onward. This includes bugfixing and updating orginal work by severedsolo, and the creation and mantinance of additonal work by Mark-kerbin.
 
-CURRENT VERSION *1.2.0
+CURRENT VERSION *1.2.0 
+Dev Note; 1.2.0 is due to be replaced by the next update sometime next month. It is highly unstable due to a couple screw ups. Suggest using 1.1.10 for the time being. 
 
 Updates and Issues; Mark-Kerbin would appreciate being notified of potential issues with Kerbal Academy Contracts, and anything contained in the Kerbal Academy folder. Please file a issue report on Kerbal Academy's Github Repo.
 
