@@ -1,2 +1,0 @@
-This is where all information about the next update will be posted. More will be added as time goes on.
-Update is currently on hold due to another unforeseen circumstance. Ie, my computer just blue screened and windows is hilariously unstable atm. Development should get going AGAIN!!! after I get back from vacation and can fix my PC. 
