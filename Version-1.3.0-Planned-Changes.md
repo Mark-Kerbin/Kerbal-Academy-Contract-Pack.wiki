@@ -40,7 +40,7 @@
    * After waypoints are flown through, the craft will need to be landed on the main runway. Safely
    * This contract WILL advance the recruit to level 1
 
- ### *_Entry Level Training Contract (1.3)_
+ ### * _Entry Level Training Contract (1.3)_
 
    * Picks Kerbal Level 0 to 2 from roster
    * Checks for level 0 to 2.9
@@ -52,7 +52,7 @@
    * Must be flown in order
    * After waypoints are flown through, the craft will need to be landed on the main runway. Safely
 
- ### *_Intermediate Level Atmospheric Training Contract  (1.3)_
+ ### * _Intermediate Level Atmospheric Training Contract  (1.3)_
   
    * Picks Kerbal Level 1 to 3 from roster
    * Checks for level 1.5 to 3.5
@@ -64,7 +64,7 @@
    * 1-3(TBD) of these pairs, ie at 1-3 Km reach speed of 220-280 m/s
    * After waypoints are flown through, and parameters met, the craft will need to be landed on the main runway. Safely
 
- ### *_Intermediate Level Orbital Training Contract_
+ ### * _Intermediate Level Orbital Training Contract_
 
    * Picks Kerbal Level 2 to 4 from roster
    * Checks for level 2.5 to 4.5
@@ -79,7 +79,7 @@
      * Circularize at.. (75km +) (Margin of error (in km) calculated by starting trainee level)
    * After all parameters met, the craft will need to be landed on Kerbin. Safely
 
- ### *_Advanced Level Orbital Training Contract_
+ ### * _Advanced Level Orbital Training Contract_
 
    * Picks Kerbal Level 3 to 4 from roster
    * Checks for level 3 to 4.9
@@ -101,7 +101,7 @@
 
 ## **New mission profiles for Engineer training (1.3)**
 
- ### *_Boot camp Contract _
+ ### * _Boot camp Contract_
 
    * Spawn New Kerbal + training probe on island
    * Contract will also pick a mentor from the roster who will need to be with the recruit, this will necessitate flying 
@@ -113,7 +113,7 @@
     * Yes that means a craft is going to have to come pick them up. 
    * This contract WILL advance the recruit to level 1
 
- ### *_Entry Level Training Contract_
+ ### * _Entry Level Training Contract_
 
    * Spawn training probe somewhere on Kerbin
    * Picks Kerbal Level 0 to 2 from roster
@@ -122,7 +122,7 @@
    * Trainee will have to wait around for 30-60 seconds presumably practicing repairs
    * After repaired are complete, the kerbal will need to be landed on the main runway. Safely
 
- ### *_Intermediate Level Drill Training Contract_ 
+ ### * _Intermediate Level Drill Training Contract_ 
 
    * Spawn training drill base somewhere on Kerbin 
    * Theres gonna be 2-3 points at which the contract will pick from. Should end up be pretty flat.
@@ -134,7 +134,7 @@
     * Not to worry the craft doesnt have to be in focus the whole time
    * After training is complete, the kerbals will need to be landed on the main runway. Safely
 
- ### *_Advanced Level Orbital Maintenance Training Contract_ 
+ ### * _Advanced Level Orbital Maintenance Training Contract_ 
 
    * Picks Kerbal Level 3 to 4 from roster
     * Checks for level 3 to 4.9
@@ -150,7 +150,7 @@
 
 ## **New mission profiles for Scientist training (1.3)**
 
- ### *_Boot camp Contract_
+ ### * _Boot camp Contract_
 
    * Spawn New Kerbal + training "station" on island
    * Trainee will need to complete the experiments on the training station
@@ -160,7 +160,7 @@
     * Yes that means a craft is going to have to come pick them up. 
    * This contract WILL advance the recruit to level 1
 
- ### *_Entry Level Training Contract_
+ ### * _Entry Level Training Contract_
 
    * Picks Kerbal Level 0 to 2 from roster
     * Checks for level 0 to 2.9
@@ -183,7 +183,7 @@
    * Trainee and Mentor will have to be in a craft while experiments are collected
    * After training is complete, the kerbals will need to be landed on the main runway. Safely
 
- ### *_Advanced Level Orbital Science Training Contract_
+ ### * _Advanced Level Orbital Science Training Contract_
 
    * Picks Kerbal Level 3 to 4 from roster
     * Checks for level 3 to 4.9
