@@ -1,0 +1,1 @@
+[Top](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#detailed-future-plans)
