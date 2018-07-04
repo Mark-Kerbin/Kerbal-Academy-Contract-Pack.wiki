@@ -26,7 +26,7 @@
 ### * Split up all contracts into profession specific ones. This will lead to more contracts and file size, but user friendly-ness will be worth it. (1.3)
 
 
-**### * New mission profiles for Pilot training (1.3)**
+### ** * New mission profiles for Pilot training (1.3)**
 
 ### _Boot camp Contract_
 
@@ -99,7 +99,7 @@
   * After all parameters met, the craft will need to be landed on Kerbin. Safely
 
 
-**### New mission profiles for Engineer training (1.3)**
+### **New mission profiles for Engineer training (1.3)**
 
 ### _Boot camp Contract _
 
@@ -150,7 +150,7 @@
 
 ### **New mission profiles for Scientist training (1.3)**
 
-### _Boot camp Contract _
+### _Boot camp Contract_
 
   * Spawn New Kerbal + training "station" on island
   * Trainee will need to complete the experiments on the training station
@@ -171,7 +171,7 @@
    * On land only
   * After repairs are complete, the kerbal will need to be landed on the main runway. Safely
 
-### _Intermediate Level Science Collection Training Contract _
+### _Intermediate Level Science Collection Training Contract_
 
   * Spawn training drill base somewhere on Kerbin 
   * Picks Kerbal Level 2 to 3 from roster
@@ -183,7 +183,7 @@
   * Trainee and Mentor will have to be in a craft while experiments are collected
   * After training is complete, the kerbals will need to be landed on the main runway. Safely
 
-### _Advanced Level Orbital Science Training Contract _
+### _Advanced Level Orbital Science Training Contract_
 
   * Picks Kerbal Level 3 to 4 from roster
    * Checks for level 3 to 4.9
@@ -200,7 +200,7 @@
 
 ### **Design "Stock" Crafts For Use In Contracts (1.3)**
 
-### _Light Trainer Aircraft (1.3) _
+### _Light Trainer Aircraft (1.3)_
   * For use in pilot bootcamp
 ### _Mini Science Ground Station (1.3)_
   * For use in scientist bootcamp
