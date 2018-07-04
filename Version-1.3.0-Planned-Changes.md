@@ -48,7 +48,7 @@
      * Only checks for integers to a level 2.9 trainee could get a level 3.0 trainer
    * Mentor and trainee will have to be on a plane on the runway, players choice.
      3-5 waypoints (TBD) will be generated and the training craft will have to be flow through them
-   * Waypoints will be somewhat far apart (5-8 Km), all below 6 km in altitude
+     * Waypoints will be somewhat far apart (5-8 Km), all below 6 km in altitude
      * Must be flown in order
    * After waypoints are flown through, the craft will need to be landed on the main runway. Safely
 
@@ -82,13 +82,13 @@
  ### * _Advanced Level Orbital Training Contract_ (N)
 
    * Picks Kerbal Level 3 to 4 from roster
-   * Checks for level 3 to 4.9
+     * Checks for level 3 to 4.9
    * Trainee will have to be in a craft on the pad
    * Contract will pick either the Mun or Minmus as target body
-   * Determined by trainee level (mun 3.9-4.9) Minmus is everything else 
+     * Determined by trainee level (mun 3.9-4.9) Minmus is everything else 
    * Craft will have to reach a predetermined orbit around the target body, then complete parameters 
-   * Mun 40 Km 0-5 degrees inclination
-   * Minmus 22 Km 0-5 degrees inclination
+     * Mun 40 Km 0-5 degrees inclination
+     * Minmus 22 Km 0-5 degrees inclination
    * 3-5 points/ parameter (TBD) will be generated and completed in order
      * They could be;
        * Periapsis (20km+)
@@ -125,7 +125,7 @@
  ### * _Intermediate Level Drill Training Contract_ (N)
 
    * Spawn training drill base somewhere on Kerbin 
-   * Theres gonna be 2-3 points at which the contract will pick from. Should end up be pretty flat.
+     * Theres gonna be 2-3 points at which the contract will pick from. Should end up be pretty flat.
    * Picks Kerbal Level 2 to 3 from roster
      * Checks for level 2.0 to 3.9
    * Picks Mentor from roster at least 1 level ahead of trainee
@@ -178,8 +178,8 @@
      * Checks for level 2.0 to 3.9
    * Picks Mentor from roster at least 1 level ahead of trainee
    * Contract selects 2 experiements to be completed in LKO
-    * Uses parts you already have
-    * No recovery required
+     * Uses parts you already have
+     * No recovery required
    * Trainee and Mentor will have to be in a craft while experiments are collected
    * After training is complete, the kerbals will need to be landed on the main runway. Safely
 
