@@ -2,11 +2,11 @@
 
 ## **Info/Key;**
 
-(P) This is planned for 1.3 but not necessarily going to happen
-(T) This is in testing for 1.3
-(R) This is ready for 1.3
-(N) Planned And Required For 1.3 Release
-(TBD) Planned Feature But Not Currently Worked On
+* (P) This is planned for 1.3 but not necessarily going to happen
+* (T) This is in testing for 1.3
+* (R) This is ready for 1.3
+* (N) Planned And Required For 1.3 Release
+* (TBD) Planned Feature But Not Currently Worked On
 
 **## Plans;**
 
