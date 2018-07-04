@@ -5,5 +5,8 @@
  _* Needed to run contracts_
 
 # **Highly Recommended**
+(Basically Required, But Only For The Good Of Your Experience)
 * [Waypoint Manager](https://forum.kerbalspaceprogram.com/index.php?/topic/94432-14x-waypoint-manager-v272-2018-03-10/)
 _ * Needed for sanity while flying the waypoint contracts_
+* [Kerbal Engineer Redux](https://github.com/jrbudda/KerbalEngineer/releases)
+_ * Needed for sanity while completing orbit contracts_
