@@ -17,7 +17,7 @@
 ### * Add updated logos (1.3)
  * Working on a new flag a logo to replace the older one. 
  * Old flag will live on as Legacy
-### *Add mission patches (1.3)
+### * Add mission patches (1.3)
  * Mission patch for engineer training
  * Mission patch for pilot training
  * Mission patch for scientist training
@@ -26,19 +26,19 @@
 ### * Split up all contracts into profession specific ones. This will lead to more contracts and file size, but user friendly-ness will be worth it. (1.3)
 
 
-### ** * New mission profiles for Pilot training (1.3)**
+### *** New mission profiles for Pilot training (1.3)**
 
-### _Boot camp Contract_
+ ### * _Boot camp Contract_
 
-  * Spawn New Kerbal + Training Aircraft On Island
-  * Contract will also pick a mentor from the roster who will need to be in the aircraft with the recruit, this will 
-    necessitate flying said mentor over.
-  * Contract will check that both mentor and recruit are in a specific craft land at the island runway
-    3-5 waypoints (TBD) will be generated and the training craft will have to be flow through them
-  * Waypoints will be somewhat far apart (5-8 Km), all below 6 km in altitude
-  * Must be flown in order
-  * After waypoints are flown through, the craft will need to be landed on the main runway. Safely
-  * This contract WILL advance the recruit to level 1
+   * Spawn New Kerbal + Training Aircraft On Island
+   * Contract will also pick a mentor from the roster who will need to be in the aircraft with the recruit, this will 
+     necessitate flying said mentor over.
+   * Contract will check that both mentor and recruit are in a specific craft land at the island runway
+     3-5 waypoints (TBD) will be generated and the training craft will have to be flow through them
+   * Waypoints will be somewhat far apart (5-8 Km), all below 6 km in altitude
+   * Must be flown in order
+   * After waypoints are flown through, the craft will need to be landed on the main runway. Safely
+   * This contract WILL advance the recruit to level 1
 
 ### _Entry Level Training Contract (1.3)_
 
