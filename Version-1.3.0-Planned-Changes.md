@@ -1,7 +1,7 @@
 # **Detailed Future Plans;**
 
 ## **Table Of Contents**
- * [**Info / Key**](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#infokey)
+ * [_**Info / Key**_](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#infokey)
 
  * [_**Plans**_](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#plans)
    * [**Minor / General**](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-bug-fixing-for-spellinggrammar-errors-reported-in-v12xp)
