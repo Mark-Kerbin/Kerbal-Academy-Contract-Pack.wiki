@@ -48,7 +48,8 @@
  * Mission patch for scientist training
 ### * Kerbalize contract descriptions (P)
  * Just want to make the contract descriptions a bit more kerbal and in universe sorta
-### * Split up all contracts into profession specific ones. This will lead to more contracts and file size, but user friendly-ness will be worth it. (N)
+### * Split up all contracts into profession specific ones. (N)
+ * This will lead to more contracts and file size, but user friendly-ness will be worth it. 
 
 
 ## **New Mission Profiles For Pilot Training (N)**
