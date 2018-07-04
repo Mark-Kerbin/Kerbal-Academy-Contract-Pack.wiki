@@ -17,7 +17,7 @@
 ### * Add updated logos (1.3)
  * Working on a new flag a logo to replace the older one. 
  * Old flag will live on as Legacy
-### * Add mission patches (1.3)
+### *Add mission patches (1.3)
  * Mission patch for engineer training
  * Mission patch for pilot training
  * Mission patch for scientist training
@@ -28,7 +28,7 @@
 
 **### * New mission profiles for Pilot training (1.3)**
 
-_### Boot camp Contract _
+### _Boot camp Contract_
 
   * Spawn New Kerbal + Training Aircraft On Island
   * Contract will also pick a mentor from the roster who will need to be in the aircraft with the recruit, this will 
@@ -40,7 +40,7 @@ _### Boot camp Contract _
   * After waypoints are flown through, the craft will need to be landed on the main runway. Safely
   * This contract WILL advance the recruit to level 1
 
-_### Entry Level Training Contract (1.3)_
+### _Entry Level Training Contract (1.3)_
 
   * Picks Kerbal Level 0 to 2 from roster
   * Checks for level 0 to 2.9
@@ -52,7 +52,7 @@ _### Entry Level Training Contract (1.3)_
   * Must be flown in order
   * After waypoints are flown through, the craft will need to be landed on the main runway. Safely
 
-_### Intermediate Level Atmospheric Training Contract  (1.3)_
+### _Intermediate Level Atmospheric Training Contract  (1.3)_
   
   * Picks Kerbal Level 1 to 3 from roster
   * Checks for level 1.5 to 3.5
@@ -64,7 +64,7 @@ _### Intermediate Level Atmospheric Training Contract  (1.3)_
   * 1-3(TBD) of these pairs, ie at 1-3 Km reach speed of 220-280 m/s
   * After waypoints are flown through, and parameters met, the craft will need to be landed on the main runway. Safely
 
-_### Intermediate Level Orbital Training Contract_
+### _Intermediate Level Orbital Training Contract_
 
   * Picks Kerbal Level 2 to 4 from roster
   * Checks for level 2.5 to 4.5
@@ -79,7 +79,7 @@ _### Intermediate Level Orbital Training Contract_
      * Circularize at.. (75km +) (Margin of error (in km) calculated by starting trainee level)
   * After all parameters met, the craft will need to be landed on Kerbin. Safely
 
-_### Advanced Level Orbital Training Contract_
+### _Advanced Level Orbital Training Contract_
 
   * Picks Kerbal Level 3 to 4 from roster
   * Checks for level 3 to 4.9
@@ -101,7 +101,7 @@ _### Advanced Level Orbital Training Contract_
 
 **### New mission profiles for Engineer training (1.3)**
 
-_### Boot camp Contract _
+### _Boot camp Contract _
 
   * Spawn New Kerbal + training probe on island
   * Contract will also pick a mentor from the roster who will need to be with the recruit, this will necessitate flying 
@@ -113,7 +113,7 @@ _### Boot camp Contract _
    * Yes that means a craft is going to have to come pick them up. 
   * This contract WILL advance the recruit to level 1
 
-_### Entry Level Training Contract_
+### _Entry Level Training Contract_
 
   * Spawn training probe somewhere on Kerbin
   * Picks Kerbal Level 0 to 2 from roster
@@ -122,7 +122,7 @@ _### Entry Level Training Contract_
   * Trainee will have to wait around for 30-60 seconds presumably practicing repairs
   * After repaired are complete, the kerbal will need to be landed on the main runway. Safely
 
-_### Intermediate Level Drill Training Contract_ 
+### _Intermediate Level Drill Training Contract_ 
 
   * Spawn training drill base somewhere on Kerbin 
   * Theres gonna be 2-3 points at which the contract will pick from. Should end up be pretty flat.
@@ -134,7 +134,7 @@ _### Intermediate Level Drill Training Contract_ 
    * Not to worry the craft doesnt have to be in focus the whole time
   * After training is complete, the kerbals will need to be landed on the main runway. Safely
 
-_### Advanced Level Orbital Maintenance Training Contract_ 
+### _Advanced Level Orbital Maintenance Training Contract_ 
 
   * Picks Kerbal Level 3 to 4 from roster
    * Checks for level 3 to 4.9
@@ -148,9 +148,9 @@ _### Advanced Level Orbital Maintenance Training Contract_ 
   * After maintenance training is complete, the kerbal will need to be landed on the main runway. Safely
 
 
-**### New mission profiles for Scientist training (1.3)**
+### **New mission profiles for Scientist training (1.3)**
 
-_### Boot camp Contract _
+### _Boot camp Contract _
 
   * Spawn New Kerbal + training "station" on island
   * Trainee will need to complete the experiments on the training station
@@ -160,7 +160,7 @@ _### Boot camp Contract _
    * Yes that means a craft is going to have to come pick them up. 
   * This contract WILL advance the recruit to level 1
 
-_### Entry Level Training Contract_
+### _Entry Level Training Contract_
 
   * Picks Kerbal Level 0 to 2 from roster
    * Checks for level 0 to 2.9
@@ -171,7 +171,7 @@ _### Entry Level Training Contract_
    * On land only
   * After repairs are complete, the kerbal will need to be landed on the main runway. Safely
 
-_### Intermediate Level Science Collection Training Contract _
+### _Intermediate Level Science Collection Training Contract _
 
   * Spawn training drill base somewhere on Kerbin 
   * Picks Kerbal Level 2 to 3 from roster
@@ -183,7 +183,7 @@ _### Intermediate Level Science Collection Training Contract _
   * Trainee and Mentor will have to be in a craft while experiments are collected
   * After training is complete, the kerbals will need to be landed on the main runway. Safely
 
-_### Advanced Level Orbital Science Training Contract _
+### _Advanced Level Orbital Science Training Contract _
 
   * Picks Kerbal Level 3 to 4 from roster
    * Checks for level 3 to 4.9
@@ -198,23 +198,23 @@ _### Advanced Level Orbital Science Training Contract _
   * After science training is complete, the kerbal will need to be landed on the main runway. Safely
 
 
-**### Design "Stock" Crafts For Use In Contracts (1.3)**
+### **Design "Stock" Crafts For Use In Contracts (1.3)**
 
-_### Light Trainer Aircraft (1.3) _
+### _Light Trainer Aircraft (1.3) _
   * For use in pilot bootcamp
-_### Mini Science Ground Station (1.3)_
+### _Mini Science Ground Station (1.3)_
   * For use in scientist bootcamp
-_### Various Lander Probes (1.3)_
+### _Various Lander Probes (1.3)_
   * For use in certain engineer contracts
-_### Drill Outpost (1.3)_
+### _Drill Outpost (1.3)_
   * For use in intermediate engineer drill training  
 
-_### New Docking/ Rendezvous mission profiles for Pilot training (TBD)_
+### _New Docking/ Rendezvous mission profiles for Pilot training (TBD)_
   * No further information at this time
-_### Create New Function For CC To Add Kerbals To Roster (TBD)_
+### _Create New Function For CC To Add Kerbals To Roster (TBD)_
   * This would be used to make the bootcamp contracts a bit less weird
 
-# Continue Apologizing For 1.2 (1.3)
+### Continue Apologizing For 1.2 (1.3)
 
 
 
