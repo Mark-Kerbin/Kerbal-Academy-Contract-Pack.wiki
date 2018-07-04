@@ -1,8 +1,8 @@
 # **Required**
 * [Module Manager](https://forum.kerbalspaceprogram.com/index.php?/topic/50533-141-module-manager-307-may-5th-2018-its-dangerous-to-go-alone-take-those-cats-with-you/)
- _* Needed to properly load contracts_
+  * _Needed to properly load contracts_
 * [Contract Configurator](https://forum.kerbalspaceprogram.com/index.php?/topic/91625-142-contract-configurator-v1250-2018-04-15/)
- _* Needed to run contracts_
+  * _Needed to run contracts_
 
 # **Highly Recommended**
 (Basically Required, But Only For The Good Of Your Experience)
