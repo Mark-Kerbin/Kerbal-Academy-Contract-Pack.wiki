@@ -3,26 +3,26 @@
 ## **Table Of Contents**
  * [**Info / Key**](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#infokey)
 
- * [### **Plans**](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#plans)
-   * [Minor / General ](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-bug-fixing-for-spellinggrammar-errors-reported-in-v12xp)
-   * [### New Pilot Contracts](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#new-mission-profiles-for-pilot-trainingn)
+ * [_**Plans**_](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#plans)
+   * [**Minor / General**](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-bug-fixing-for-spellinggrammar-errors-reported-in-v12xp)
+   * [**New Pilot Contracts**](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#new-mission-profiles-for-pilot-trainingn)
      * [_Boot Camp_](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-boot-camp-contract-n)
      * [_Entry Level Atmospheric Training_](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-entry-level-training-contract-t)
      * [_Intermediate Level Atmospheric Training_](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-intermediate-level-atmospheric-training-contract-t)
      * [_Intermediate Level Orbital Training_](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-intermediate-level-orbital-training-contract-n)
      * [_Advanced Level Orbital Training_](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-advanced-level-orbital-training-contract-n)
-   * [### New  Engineer Contracts](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#new-mission-profiles-for-engineertraining-n)
+   * [**New  Engineer Contracts**](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#new-mission-profiles-for-engineertraining-n)
      * [_Boot Camp_](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-boot-camp-contract-n-1)
      * [_Entry Level Training_](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-entry-level-training-contract-n)
      * [_Intermediate Level Drill Training_](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-intermediate-level-drill-training-contractn)
      * [_Advanced Level Orbital Maintenance Training_](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-advanced-level-orbital-maintenancetraining-contractn)
-   * [### New Scientist Contracts](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#new-mission-profiles-for-scientisttraining-n)
+   * [**New Scientist Contracts**](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#new-mission-profiles-for-scientisttraining-n)
      * [_Boot Camp_](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-boot-camp-contract-n-2)
      * [_Entry Level Training_](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-entry-level-training-contract-n-1)
      * [_Intermediate Level Science Collection Training_](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#intermediate-level-science-collection-training-contract-n)
      * [_Advanced Level Orbital Science Training_](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-advanced-level-orbital-science-training-contract-n)
-   * [### New Craft For Contracts](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#design-stock-crafts-for-use-in-contractst)
-   * [### Other Stuff](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#other-stuff)
+   * [**New Craft For Contracts**](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#design-stock-crafts-for-use-in-contractst)
+   * [**Other Stuff**](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#other-stuff)
 
 
 ## **Info/Key;**
