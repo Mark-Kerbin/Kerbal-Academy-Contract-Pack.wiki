@@ -21,8 +21,8 @@
      * [Entry Level Training](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-entry-level-training-contract-n-1)
      * [Intermediate Level Science Collection Training](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#intermediate-level-science-collection-training-contract-n)
      * [Advanced Level Orbital Science Training](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-advanced-level-orbital-science-training-contract-n)
-   * [New Craft For Contracts](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#design-stock-crafts-for-use-in-contractst)
-   * [Other Stuff](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#other-stuff)
+  * [New Craft For Contracts](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#design-stock-crafts-for-use-in-contractst)
+  * [Other Stuff](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#other-stuff)
 
 
 ## **Info/Key;**
