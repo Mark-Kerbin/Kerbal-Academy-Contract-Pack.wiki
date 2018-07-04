@@ -240,6 +240,15 @@
    * No further information at this time
  ### * _Create New Function For CC To Add Kerbals To Roster_ (TBD)
    * This would be used to make the bootcamp contracts a bit less weird
+ ### * _Group Contracts_ (TBD)
+   * Contracts with multiple trainees for one mentor. 
+   * Less Experience gain, but cheaper?
+ ### * _Contract Group For Each Profession_ (TBD)
+   * Make Contracts Easier To Find/ Navigate
+ ### * _Extraplanetary Contracts_ (TBD)
+   * Training For Kerbals Already Out On Missions
+   * Eva contracts for kerbals in space
+   * Rover or Science contracts for kerbals on extraplanetary bases
 
 ### Continue Apologizing For 1.2 
 
