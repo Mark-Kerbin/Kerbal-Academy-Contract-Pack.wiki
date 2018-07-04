@@ -165,10 +165,10 @@
    * Picks Kerbal Level 0 to 2 from roster
     * Checks for level 0 to 2.9
    * Contract picks a few science experiments (1-3) that need to be completed
-    * Uses parts you already have
-    * No recovery required
-    * Kerbin only
-    * On land only
+     * Uses parts you already have
+     * No recovery required
+     * Kerbin only
+     * On land only
    * After repairs are complete, the kerbal will need to be landed on the main runway. Safely
 
  ### *_Intermediate Level Science Collection Training Contract_ (N)
