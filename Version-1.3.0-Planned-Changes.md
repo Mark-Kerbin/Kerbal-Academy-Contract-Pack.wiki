@@ -1,5 +1,30 @@
 # **Detailed Future Plans;**
 
+## **Table Of Contents**
+ * [Info / Key](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#infokey)
+
+ * [Plans](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#plans)
+   * [Minor / General ](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-bug-fixing-for-spellinggrammar-errors-reported-in-v12xp)
+   * [New Pilot Contracts](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#new-mission-profiles-for-pilot-trainingn)
+     * [Boot Camp](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-boot-camp-contract-n)
+     * [Entry Level Atmospheric Training](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-entry-level-training-contract-t)
+     * [Intermediate Level Atmospheric Training](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-intermediate-level-atmospheric-training-contract-t)
+     * [Intermediate Level Orbital Training](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-intermediate-level-orbital-training-contract-n)
+     * [Advanced Level Orbital Training](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-advanced-level-orbital-training-contract-n)
+   * [New  Engineer Contracts](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#new-mission-profiles-for-engineertraining-n)
+     * [Boot Camp](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-boot-camp-contract-n-1)
+     * [Entry Level Training](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-entry-level-training-contract-n)
+     * [Intermediate Level Drill Training](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-intermediate-level-drill-training-contractn)
+     * [Advanced Level Orbital Maintenance Training](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-advanced-level-orbital-maintenancetraining-contractn)
+   * [New Scientist Contracts](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#new-mission-profiles-for-scientisttraining-n)
+     * [Boot Camp](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-boot-camp-contract-n-2)
+     * [Entry Level Training](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-entry-level-training-contract-n-1)
+     * [Intermediate Level Science Collection Training](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#intermediate-level-science-collection-training-contract-n)
+     * [Advanced Level Orbital Science Training](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#-advanced-level-orbital-science-training-contract-n)
+   * [New Craft For Contracts](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#design-stock-crafts-for-use-in-contractst)
+   * [Other Stuff](https://github.com/Mark-Kerbin/Kerbal-Academy-Contract-Pack/wiki/Version-1.3.0-Planned-Changes#other-stuff)
+
+
 ## **Info/Key;**
 
 * (P) This is planned for 1.3 but not necessarily going to happen
@@ -23,7 +48,7 @@
  * Mission patch for scientist training
 ### * Kerbalize contract descriptions (P)
  * Just want to make the contract descriptions a bit more kerbal and in universe sorta
-### * Split up all contracts into profession specific ones. This will lead to more contracts and file size, but user friendly-ness will be worth it. (1.3)
+### * Split up all contracts into profession specific ones. This will lead to more contracts and file size, but user friendly-ness will be worth it. (N)
 
 
 ## **New Mission Profiles For Pilot Training (N)**
