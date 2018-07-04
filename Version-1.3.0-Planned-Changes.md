@@ -71,12 +71,12 @@
    * Picks Mentor from roster at least 1 level ahead of trainee
    * Mentor and Trainee will have to be in a craft on the pad
    * 3-5 points/ parameter (TBD) will be generated and completed in order
-    * They could be;
-     * Periapsis (75km+)
-     * Inclination 
-     * Eccentricity
-     * Speed/ Orbital Velocity
-     * Circularize at.. (75km +) (Margin of error (in km) calculated by starting trainee level)
+     * They could be;
+      * Periapsis (20km+)
+      * Inclination 
+      * Eccentricity
+      * Speed/ Orbital Velocity
+      * Circularize at.. (20km +) (Margin of error (in km) calculated by starting trainee level)
    * After all parameters met, the craft will need to be landed on Kerbin. Safely
 
  ### * _Advanced Level Orbital Training Contract_ (N)
