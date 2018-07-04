@@ -1,0 +1,9 @@
+# **Required**
+* [Module Manager](https://forum.kerbalspaceprogram.com/index.php?/topic/50533-141-module-manager-307-may-5th-2018-its-dangerous-to-go-alone-take-those-cats-with-you/)
+ _* Needed to properly load contracts_
+* [Contract Configurator](https://forum.kerbalspaceprogram.com/index.php?/topic/91625-142-contract-configurator-v1250-2018-04-15/)
+ _* Needed to run contracts_
+
+# **Highly Recommended**
+* [Waypoint Manager](https://forum.kerbalspaceprogram.com/index.php?/topic/94432-14x-waypoint-manager-v272-2018-03-10/)
+_ * Needed for sanity while flying the waypoint contracts_
