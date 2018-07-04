@@ -1,6 +1,6 @@
-**# Detailed Future Plans;**
+# **Detailed Future Plans;**
 
-**## Info/Key;**
+## **Info/Key;**
 
 (P) This is planned for 1.3 but not necessarily going to happen
 (T) This is in testing for 1.3
@@ -23,8 +23,7 @@
  * Mission patch for scientist training
 ### * Kerbalize contract descriptions (1.3)
  * Just want to make the contract descriptions a bit more kerbal and in universe sorta
-### * Split up all contracts into profession specific ones. This will lead to more contracts and file size, but user friendly- 
-###   ness will be worth it. (1.3)
+### * Split up all contracts into profession specific ones. This will lead to more contracts and file size, but user friendly-ness will be worth it. (1.3)
 
 
 **### * New mission profiles for Pilot training (1.3)**
