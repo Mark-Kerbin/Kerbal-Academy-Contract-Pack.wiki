@@ -35,33 +35,33 @@
      necessitate flying said mentor over.
    * Contract will check that both mentor and recruit are in a specific craft land at the island runway
      3-5 waypoints (TBD) will be generated and the training craft will have to be flow through them
-   * Waypoints will be somewhat far apart (5-8 Km), all below 6 km in altitude
-   * Must be flown in order
+    * Waypoints will be somewhat far apart (5-8 Km), all below 6 km in altitude
+    * Must be flown in order
    * After waypoints are flown through, the craft will need to be landed on the main runway. Safely
    * This contract WILL advance the recruit to level 1
 
  ### * _Entry Level Training Contract_ (T)
 
    * Picks Kerbal Level 0 to 2 from roster
-   * Checks for level 0 to 2.9
+    * Checks for level 0 to 2.9
    * Picks Mentor from roster at least 1 level ahead of trainee
-   * Only checks for integers to a level 2.9 trainee could get a level 3.0 trainer
+    * Only checks for integers to a level 2.9 trainee could get a level 3.0 trainer
    * Mentor and trainee will have to be on a plane on the runway, players choice.
      3-5 waypoints (TBD) will be generated and the training craft will have to be flow through them
    * Waypoints will be somewhat far apart (5-8 Km), all below 6 km in altitude
-   * Must be flown in order
+    * Must be flown in order
    * After waypoints are flown through, the craft will need to be landed on the main runway. Safely
 
  ### * _Intermediate Level Atmospheric Training Contract_ (T)
   
    * Picks Kerbal Level 1 to 3 from roster
-   * Checks for level 1.5 to 3.5
+    * Checks for level 1.5 to 3.5
    * Trainee will have to be in a plane on the runway, players choice.
      3-5 waypoints (TBD) will be generated and the training craft will have to be flow through them
-   * Waypoints will be somewhat near (3-6 Km), all below 12 km in altitude
-   * Must be flown in order
+    * Waypoints will be somewhat near (3-6 Km), all below 12 km in altitude
+    * Must be flown in order
    * After waypoints various speed and altitude requirements will need to be met
-   * 1-3(TBD) of these pairs, ie at 1-3 Km reach speed of 220-280 m/s
+    * 1-3(TBD) of these pairs, ie at 1-3 Km reach speed of 220-280 m/s
    * After waypoints are flown through, and parameters met, the craft will need to be landed on the main runway. Safely
 
  ### * _Intermediate Level Orbital Training Contract_ (N)
