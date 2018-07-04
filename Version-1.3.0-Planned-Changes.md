@@ -8,7 +8,7 @@
 * (N) Planned And Required For 1.3 Release
 * (TBD) Planned Feature But Not Currently Worked On
 
-**## Plans;**
+## **Plans;**
 
 ### * Bug-fixing for spelling/grammar errors reported in v1.2.x (N)
 ### * Re-balance Contract Pricing (N)
