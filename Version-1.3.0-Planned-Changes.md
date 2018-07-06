@@ -90,7 +90,7 @@
      * 1-3(TBD) of these pairs, ie at 1-3 Km reach speed of 220-280 m/s
    * After waypoints are flown through, and parameters met, the craft will need to be landed on the main runway. Safely
 
- ### * _Intermediate Level Orbital Training Contract_ (N)
+ ### * _Intermediate Level Orbital Training Contract_ (T)
 
    * Picks Kerbal Level 2 to 4 from roster
      * Checks for level 2.5 to 4.5
@@ -105,7 +105,7 @@
        * Circularize at.. (75km +) (Margin of error (in km) calculated by starting trainee level)
    * After all parameters met, the craft will need to be landed on Kerbin. Safely
 
- ### * _Advanced Level Orbital Training Contract_ (N)
+ ### * _Advanced Level Orbital Training Contract_ (T)
 
    * Picks Kerbal Level 3 to 4 from roster
      * Checks for level 3 to 4.9
