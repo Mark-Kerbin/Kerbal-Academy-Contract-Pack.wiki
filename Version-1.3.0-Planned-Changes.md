@@ -52,9 +52,9 @@
  * This will lead to more contracts and file size, but user friendly-ness will be worth it. 
 
 
-## **New Mission Profiles For Pilot Training (N)**
+## **New Mission Profiles For Pilot Training (T)**
 
- ### * _Boot camp Contract_ (N)
+ ### * _Boot camp Contract_ (T)
 
    * Spawn New Kerbal + Training Aircraft On Island
    * Contract will also pick a mentor from the roster who will need to be in the aircraft with the recruit, this will 
@@ -224,9 +224,9 @@
    * After science training is complete, the kerbal will need to be landed on the main runway. Safely
 
 
-## **Design "Stock" Crafts For Use In Contracts (T)**
+## **Design "Stock" Crafts For Use In Contracts (R)**
 
- ### * _Light Trainer Aircraft_ (T)
+ ### * _Light Trainer Aircraft_ (R)
    * For use in pilot bootcamp
  ### * _Mini Science Ground Station_  (R)
    * For use in scientist bootcamp
