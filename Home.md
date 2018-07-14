@@ -1,4 +1,4 @@
-#_** Kerbal Academy Contract Pack **_
+# _** Kerbal Academy Contract Pack **_
 ## **General Info**
 
 Kerbal Academy is maintained by Mark-Kerbin
